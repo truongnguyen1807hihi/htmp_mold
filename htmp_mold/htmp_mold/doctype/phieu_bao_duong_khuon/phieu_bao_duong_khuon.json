@@ -1,0 +1,127 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-15 22:58:27.016269",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_sdp4",
+  "ma_khuon",
+  "so_shot_thuc_hien",
+  "loai_bao_duong",
+  "trang_thai",
+  "nguoi_thuc_hien",
+  "ngay_bat_dau",
+  "ngay_hoan_thanh",
+  "ket_qua_tong",
+  "ghi_chu",
+  "huong_dan_bao_duong_html",
+  "chi_tiet_bao_duong",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_sdp4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ma_khuon",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "M\u00e3 khu\u00f4n",
+   "options": "Ho So Khuon",
+   "reqd": 1
+  },
+  {
+   "fieldname": "so_shot_thuc_hien",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 Shot t\u1ea1i th\u1eddi \u0111i\u1ec3m BD"
+  },
+  {
+   "fieldname": "loai_bao_duong",
+   "fieldtype": "Select",
+   "label": "Lo\u1ea1i b\u1ea3o d\u01b0\u1ee1ng",
+   "options": "C\u1ea5p 1\nC\u1ea5p 2\nC\u1ea5p 3"
+  },
+  {
+   "fieldname": "chi_tiet_bao_duong",
+   "fieldtype": "Table",
+   "label": "Chi ti\u1ebft b\u1ea3o d\u01b0\u1ee1ng",
+   "options": "Chi Tiet Bao Duong"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Phieu Bao Duong Khuon",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "M\u1edf\n\u0110ang th\u1ef1c hi\u1ec7n\nHo\u00e0n th\u00e0nh\nH\u1ee7y",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nguoi_thuc_hien",
+   "fieldtype": "Data",
+   "label": "Ng\u01b0\u1eddi th\u1ef1c hi\u1ec7n"
+  },
+  {
+   "fieldname": "ngay_bat_dau",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y b\u1eaft \u0111\u1ea7u"
+  },
+  {
+   "fieldname": "ket_qua_tong",
+   "fieldtype": "Select",
+   "label": "K\u1ebft qu\u1ea3 t\u1ed5ng",
+   "options": "\u0110\u1ea1t\nTheo d\u00f5i"
+  },
+  {
+   "fieldname": "ghi_chu",
+   "fieldtype": "Small Text",
+   "label": "Ghi ch\u00fa"
+  },
+  {
+   "fieldname": "ngay_hoan_thanh",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y ho\u00e0n th\u00e0nh"
+  },
+  {
+   "fieldname": "huong_dan_bao_duong_html",
+   "fieldtype": "HTML",
+   "label": "H\u01b0\u1edbng d\u1eabn b\u1ea3o d\u01b0\u1ee1ng"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-07-21 01:26:07.346542",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Phieu Bao Duong Khuon",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

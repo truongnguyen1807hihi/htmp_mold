@@ -1,0 +1,27 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2026-07-20 15:22:30.953129",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2026-07-20 15:22:30.953129",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Khuon Den Han Bao Duong",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Ho So Khuon",
+ "reference_report": "",
+ "report_name": "Khuon Den Han Bao Duong",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ]
+}

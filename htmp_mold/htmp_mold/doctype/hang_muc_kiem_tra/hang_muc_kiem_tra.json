@@ -1,0 +1,57 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-11 10:38:19.342194",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ten_hang_muc",
+  "tieu_chuan",
+  "phuong_phap"
+ ],
+ "fields": [
+  {
+   "fieldname": "ten_hang_muc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean h\u1ea1ng m\u1ee5c",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tieu_chuan",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ti\u00eau chu\u1ea9n"
+  },
+  {
+   "fieldname": "phuong_phap",
+   "fieldtype": "Data",
+   "label": "Ph\u01b0\u01a1ng ph\u00e1p"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-20 10:31:53.504431",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Hang Muc Kiem Tra",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

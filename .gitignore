@@ -1,7 +1,14 @@
+*.bak
+*.bak_*
 .DS_Store
-*.pyc
 *.egg-info
+*.importer_backup_*
+*.log
+node_modules
+node_modules/
+*.pyc
+__pycache____pycache__/
+*.py[cod]
 *.swp
 tags
-node_modules
-__pycache__
+*.backup_*

@@ -1,0 +1,833 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:ma_khuon",
+ "creation": "2026-07-11 15:35:50.030339",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_tong_quan",
+  "overview_html",
+  "tab_dinh_danh",
+  "sec_dinh_danh",
+  "ma_khuon",
+  "ten_khuon",
+  "khach_hang",
+  "khach_hang_nguon",
+  "trang_thai",
+  "stage",
+  "column_break_lqoq",
+  "model",
+  "ma_hi",
+  "die_no",
+  "trang_thai_nguon",
+  "sec_ke_hoach_khuon_moi",
+  "ngay_du_kien_bat_dau",
+  "column_break_ynru",
+  "ngay_du_kien_hoan_thanh",
+  "column_break_hxfk",
+  "ngay_hoan_thanh_thuc_te",
+  "sec_tiep_nhan",
+  "ngay_nhan",
+  "vi_tri_khuon",
+  "vi_tri_khuon_nguon",
+  "ma_kho",
+  "khu_vuc_vi_tri",
+  "column_break_maok",
+  "vi_tri_hsk",
+  "sec_van_hanh_khuon_mp",
+  "tinh_trang_khuon",
+  "phan_loai_hsk",
+  "column_break_van_hanh_khuon_mp",
+  "ngay_san_xuat_cuoi",
+  "sec_phat_sinh_ng",
+  "thoi_diem_phat_sinh",
+  "ngay_phat_sinh_ng",
+  "loi_ng",
+  "column_break_phat_sinh_ng",
+  "nguyen_nhan_ng",
+  "phuong_an_sua_ng",
+  "noi_sua_ng",
+  "ngay_sua_xong_ng",
+  "sec_san_pham",
+  "danh_sach_san_pham",
+  "tab_thong_so",
+  "sec_kich_thuoc",
+  "loai_khuon",
+  "tong_so_cavity",
+  "trong_luong",
+  "column_break_hzzs",
+  "kich_thuoc_khuon",
+  "vat_lieu_loi_khuon",
+  "loai_be_mat",
+  "sec_bom",
+  "loai_gate",
+  "so_cong_hot_runner",
+  "column_break_gjtj",
+  "duong_kinh_bac_phun",
+  "vong_dinh_vi",
+  "sec_co_cau",
+  "insert_sets",
+  "lifter",
+  "slider",
+  "chot_date",
+  "column_break_wauy",
+  "oc_nuoc",
+  "van_dau",
+  "connector",
+  "cuon_cat_khi",
+  "sec_date_code",
+  "date_year",
+  "date_month",
+  "column_break_jrub",
+  "date_day",
+  "sec_gioi_han_co_cau",
+  "limit_30_gian_day",
+  "limit_30_slider",
+  "column_break_gioi_han_co_cau",
+  "limit_25_gian_day",
+  "limit_25_slider",
+  "tab_may_moc",
+  "sec_dac_tinh_nhua",
+  "mau_nhua",
+  "tinh_chat_nhua",
+  "column_break_ycqp",
+  "nhiet_do_khuon",
+  "sec_timer_say_nhua",
+  "sl_kim_cat_gate_tu_dong",
+  "sl_timer",
+  "loai_timer",
+  "nhiet_do_say",
+  "column_break_timer_say_nhua",
+  "thoi_gian_timer",
+  "say_nhua",
+  "thoi_gian_say_toi_thieu",
+  "loai_may_say",
+  "sec_thong_so_ep_khuon",
+  "chieu_dai_day_thoat_sp",
+  "ap_luc_phun_lon_nhat",
+  "ap_luc_nen_lon_nhat",
+  "column_break_thong_so_ep_khuon",
+  "loai_may_on_dinh_nhiet",
+  "sec_thiet_bi_phu_tro",
+  "sl_may_bom_chiller",
+  "sl_may_bom_nuoc_nong",
+  "sl_may_bom_dau",
+  "column_break_thiet_bi_phu_tro",
+  "ngay_bat_dau_lam_khuon",
+  "ngay_bao_hanh_gan_nhat",
+  "tab_tuoi_tho",
+  "sec_shot",
+  "tong_so_shot",
+  "so_shot_hien_tai",
+  "so_shot_bd_gan_nhat",
+  "column_break_affb",
+  "shot_bao_hanh",
+  "chu_ky_bao_duong_shot",
+  "sec_thoi_gian",
+  "ngay_bd_gan_nhat",
+  "column_break_vkor",
+  "chu_ky_bao_duong_ngay",
+  "sec_ghi_chu",
+  "diem_chu_y_dac_biet",
+  "diem_chu_y_bao_tri",
+  "ghi_chu_chung"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_tong_quan",
+   "fieldtype": "Tab Break",
+   "label": "T\u1ed5ng quan"
+  },
+  {
+   "fieldname": "overview_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "tab_dinh_danh",
+   "fieldtype": "Tab Break",
+   "label": "\u0110\u1ecbnh danh & Th\u00f4ng tin"
+  },
+  {
+   "fieldname": "sec_dinh_danh",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1ecbnh danh khu\u00f4n"
+  },
+  {
+   "fieldname": "ma_khuon",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "M\u00e3 khu\u00f4n",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ten_khuon",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "T\u00ean khu\u00f4n"
+  },
+  {
+   "fieldname": "khach_hang",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Kh\u00e1ch h\u00e0ng"
+  },
+  {
+   "fieldname": "khach_hang_nguon",
+   "fieldtype": "Data",
+   "label": "Kh\u00e1ch h\u00e0ng ngu\u1ed3n Excel"
+  },
+  {
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "Ho\u1ea1t \u0111\u1ed9ng\n\u0110ang s\u1eeda\nCh\u1edd b\u1ea3o d\u01b0\u1ee1ng\nH\u1ee7y"
+  },
+  {
+   "fieldname": "stage",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Giai \u0111o\u1ea1n khu\u00f4n",
+   "options": "Ch\u01b0a x\u00e1c \u0111\u1ecbnh\nKhu\u00f4n m\u1edbi\nKhu\u00f4n MP"
+  },
+  {
+   "fieldname": "column_break_lqoq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "model",
+   "fieldtype": "Data",
+   "label": "Model"
+  },
+  {
+   "fieldname": "ma_hi",
+   "fieldtype": "Data",
+   "label": "M\u00e3 HI"
+  },
+  {
+   "fieldname": "die_no",
+   "fieldtype": "Data",
+   "label": "Die no"
+  },
+  {
+   "fieldname": "trang_thai_nguon",
+   "fieldtype": "Data",
+   "label": "Tr\u1ea1ng th\u00e1i ngu\u1ed3n Excel"
+  },
+  {
+   "depends_on": "eval:doc.stage === \"Khu\u00f4n m\u1edbi\" || doc.ngay_hoan_thanh_thuc_te",
+   "fieldname": "sec_ke_hoach_khuon_moi",
+   "fieldtype": "Section Break",
+   "label": "K\u1ebf ho\u1ea1ch khu\u00f4n m\u1edbi"
+  },
+  {
+   "fieldname": "ngay_du_kien_bat_dau",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y d\u1ef1 ki\u1ebfn b\u1eaft \u0111\u1ea7u"
+  },
+  {
+   "fieldname": "column_break_ynru",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ngay_du_kien_hoan_thanh",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y d\u1ef1 ki\u1ebfn ho\u00e0n th\u00e0nh"
+  },
+  {
+   "fieldname": "column_break_hxfk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ngay_hoan_thanh_thuc_te",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y ho\u00e0n th\u00e0nh th\u1ef1c t\u1ebf"
+  },
+  {
+   "fieldname": "sec_tiep_nhan",
+   "fieldtype": "Section Break",
+   "label": "Ti\u1ebfp nh\u1eadn & l\u01b0u kho"
+  },
+  {
+   "fieldname": "ngay_nhan",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y nh\u1eadn khu\u00f4n"
+  },
+  {
+   "fieldname": "vi_tri_khuon",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "V\u1ecb tr\u00ed khu\u00f4n",
+   "options": "Danh Muc Vi Tri Khuon"
+  },
+  {
+   "fieldname": "vi_tri_khuon_nguon",
+   "fieldtype": "Data",
+   "label": "V\u1ecb tr\u00ed khu\u00f4n ngu\u1ed3n Excel"
+  },
+  {
+   "fetch_from": "vi_tri_khuon.ma_kho",
+   "fieldname": "ma_kho",
+   "fieldtype": "Data",
+   "label": "M\u00e3 kho",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "vi_tri_khuon.ten_vi_tri",
+   "fieldname": "khu_vuc_vi_tri",
+   "fieldtype": "Data",
+   "label": "Khu v\u1ef1c v\u1ecb tr\u00ed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_maok",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vi_tri_hsk",
+   "fieldtype": "Data",
+   "label": "V\u1ecb tr\u00ed HSK"
+  },
+  {
+   "fieldname": "sec_van_hanh_khuon_mp",
+   "fieldtype": "Section Break",
+   "label": "Th\u00f4ng tin v\u1eadn h\u00e0nh & ph\u00e2n lo\u1ea1i"
+  },
+  {
+   "fieldname": "tinh_trang_khuon",
+   "fieldtype": "Data",
+   "label": "T\u00ecnh tr\u1ea1ng khu\u00f4n"
+  },
+  {
+   "fieldname": "phan_loai_hsk",
+   "fieldtype": "Data",
+   "label": "Ph\u00e2n lo\u1ea1i HSK"
+  },
+  {
+   "fieldname": "column_break_van_hanh_khuon_mp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ngay_san_xuat_cuoi",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y s\u1ea3n xu\u1ea5t cu\u1ed1i c\u00f9ng"
+  },
+  {
+   "fieldname": "sec_phat_sinh_ng",
+   "fieldtype": "Section Break",
+   "label": "Ph\u00e1t sinh NG & s\u1eeda ch\u1eefa g\u1ea7n nh\u1ea5t"
+  },
+  {
+   "fieldname": "thoi_diem_phat_sinh",
+   "fieldtype": "Data",
+   "label": "Th\u1eddi \u0111i\u1ec3m ph\u00e1t sinh (NMD/MP)"
+  },
+  {
+   "fieldname": "ngay_phat_sinh_ng",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y ph\u00e1t sinh NG"
+  },
+  {
+   "fieldname": "loi_ng",
+   "fieldtype": "Small Text",
+   "label": "L\u1ed7i NG"
+  },
+  {
+   "fieldname": "column_break_phat_sinh_ng",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nguyen_nhan_ng",
+   "fieldtype": "Small Text",
+   "label": "Nguy\u00ean nh\u00e2n"
+  },
+  {
+   "fieldname": "phuong_an_sua_ng",
+   "fieldtype": "Small Text",
+   "label": "Ph\u01b0\u01a1ng \u00e1n s\u1eeda"
+  },
+  {
+   "fieldname": "noi_sua_ng",
+   "fieldtype": "Data",
+   "label": "N\u01a1i s\u1eeda"
+  },
+  {
+   "fieldname": "ngay_sua_xong_ng",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y s\u1eeda xong"
+  },
+  {
+   "fieldname": "sec_san_pham",
+   "fieldtype": "Section Break",
+   "label": "S\u1ea3n ph\u1ea9m & \u0111\u00f3ng g\u00f3i"
+  },
+  {
+   "fieldname": "danh_sach_san_pham",
+   "fieldtype": "Table",
+   "label": "Danh s\u00e1ch s\u1ea3n ph\u1ea9m",
+   "options": "San Pham Khuon"
+  },
+  {
+   "fieldname": "tab_thong_so",
+   "fieldtype": "Tab Break",
+   "label": "Th\u00f4ng s\u1ed1 & C\u01a1 c\u1ea5u"
+  },
+  {
+   "fieldname": "sec_kich_thuoc",
+   "fieldtype": "Section Break",
+   "label": "K\u00edch th\u01b0\u1edbc & V\u1eadt li\u1ec7u"
+  },
+  {
+   "fieldname": "loai_khuon",
+   "fieldtype": "Data",
+   "label": "Lo\u1ea1i khu\u00f4n"
+  },
+  {
+   "fieldname": "tong_so_cavity",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 cavity (l\u00f2ng khu\u00f4n) (PCS)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "trong_luong",
+   "fieldtype": "Float",
+   "label": "Tr\u1ecdng l\u01b0\u1ee3ng khu\u00f4n (Kg)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_hzzs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "kich_thuoc_khuon",
+   "fieldtype": "Data",
+   "label": "K\u00edch th\u01b0\u1edbc (RxCxD)"
+  },
+  {
+   "fieldname": "vat_lieu_loi_khuon",
+   "fieldtype": "Data",
+   "label": "V\u1eadt li\u1ec7u l\u00f5i khu\u00f4n"
+  },
+  {
+   "fieldname": "loai_be_mat",
+   "fieldtype": "Data",
+   "label": "Lo\u1ea1i b\u1ec1 m\u1eb7t",
+   "options": "Th\u01b0\u1eddng\nNh\u00e1m\nG\u01b0\u01a1ng\nNh\u00e1m (VDI 24)\nB\u00f3ng g\u01b0\u01a1ng (SPI A1)\nV\u00e2n (Texture)\nM\u1edd (Matte)"
+  },
+  {
+   "fieldname": "sec_bom",
+   "fieldtype": "Section Break",
+   "label": "H\u1ec7 th\u1ed1ng phun & Gate"
+  },
+  {
+   "fieldname": "loai_gate",
+   "fieldtype": "Data",
+   "label": "Lo\u1ea1i Gate"
+  },
+  {
+   "fieldname": "so_cong_hot_runner",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 c\u1ed5ng hot/runner",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_gjtj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "duong_kinh_bac_phun",
+   "fieldtype": "Data",
+   "label": "\u0110\u01b0\u1eddng k\u00ednh b\u1ea1c phun"
+  },
+  {
+   "fieldname": "vong_dinh_vi",
+   "fieldtype": "Float",
+   "label": "\u0110\u01b0\u1eddng k\u00ednh v\u00f2ng \u0111\u1ecbnh v\u1ecb (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "sec_co_cau",
+   "fieldtype": "Section Break",
+   "label": "C\u01a1 c\u1ea5u & Ph\u1ee5 tr\u1ee3"
+  },
+  {
+   "fieldname": "insert_sets",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 b\u1ed9 insert",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "lifter",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 l\u01b0\u1ee3ng lifter (\u0111\u1ea9y xi\u00ean)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "slider",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 l\u01b0\u1ee3ng slider",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "chot_date",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 l\u01b0\u1ee3ng ch\u1ed1t date",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_wauy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "oc_nuoc",
+   "fieldtype": "Data",
+   "label": "SL \u1ed1c n\u01b0\u1edbc/k\u00edch th\u01b0\u1edbc \u1ed1c n\u01b0\u1edbc (Pcs)"
+  },
+  {
+   "fieldname": "van_dau",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 c\u1ed5ng van d\u1ea7u"
+  },
+  {
+   "fieldname": "connector",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 connector"
+  },
+  {
+   "fieldname": "cuon_cat_khi",
+   "fieldtype": "Data",
+   "label": "S\u1ed1 cu\u1ed9n c\u1eaft kh\u00ed"
+  },
+  {
+   "fieldname": "sec_date_code",
+   "fieldtype": "Section Break",
+   "label": "C\u00e0i \u0111\u1eb7t Date Code"
+  },
+  {
+   "fieldname": "date_year",
+   "fieldtype": "Data",
+   "label": "Date n\u0103m"
+  },
+  {
+   "fieldname": "date_month",
+   "fieldtype": "Data",
+   "label": "Date th\u00e1ng"
+  },
+  {
+   "fieldname": "column_break_jrub",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_day",
+   "fieldtype": "Data",
+   "label": "Date ng\u00e0y"
+  },
+  {
+   "fieldname": "sec_gioi_han_co_cau",
+   "fieldtype": "Section Break",
+   "label": "Gi\u1edbi h\u1ea1n c\u01a1 c\u1ea5u"
+  },
+  {
+   "fieldname": "limit_30_gian_day",
+   "fieldtype": "Data",
+   "label": "Limit 3.0 gi\u00e0n \u0111\u1ea9y"
+  },
+  {
+   "fieldname": "limit_30_slider",
+   "fieldtype": "Data",
+   "label": "Limit 3.0 slider"
+  },
+  {
+   "fieldname": "column_break_gioi_han_co_cau",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "limit_25_gian_day",
+   "fieldtype": "Data",
+   "label": "Limit 2.5 gi\u00e0n \u0111\u1ea9y"
+  },
+  {
+   "fieldname": "limit_25_slider",
+   "fieldtype": "Data",
+   "label": "Limit 2.5 slider"
+  },
+  {
+   "fieldname": "tab_may_moc",
+   "fieldtype": "Tab Break",
+   "label": "Th\u00f4ng s\u1ed1 k\u1ef9 thu\u1eadt & V\u1eadt li\u1ec7u"
+  },
+  {
+   "fieldname": "sec_dac_tinh_nhua",
+   "fieldtype": "Section Break",
+   "label": "\u0110\u1eb7c t\u00ednh Nh\u1ef1a (Material Specs)"
+  },
+  {
+   "fieldname": "mau_nhua",
+   "fieldtype": "Data",
+   "label": "M\u00e0u nh\u1ef1a"
+  },
+  {
+   "fieldname": "tinh_chat_nhua",
+   "fieldtype": "Data",
+   "label": "T\u00ednh ch\u1ea5t nh\u1ef1a"
+  },
+  {
+   "fieldname": "column_break_ycqp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nhiet_do_khuon",
+   "fieldtype": "Data",
+   "label": "Nhi\u1ec7t \u0111\u1ed9 khu\u00f4n"
+  },
+  {
+   "fieldname": "sec_timer_say_nhua",
+   "fieldtype": "Section Break",
+   "label": "Timer & s\u1ea5y nh\u1ef1a"
+  },
+  {
+   "fieldname": "sl_kim_cat_gate_tu_dong",
+   "fieldtype": "Int",
+   "label": "SL k\u00ecm c\u1eaft gate t\u1ef1 \u0111\u1ed9ng",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "sl_timer",
+   "fieldtype": "Int",
+   "label": "SL timer",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "loai_timer",
+   "fieldtype": "Data",
+   "label": "Lo\u1ea1i timer"
+  },
+  {
+   "fieldname": "nhiet_do_say",
+   "fieldtype": "Float",
+   "label": "Nhi\u1ec7t \u0111\u1ed9 s\u1ea5y (*C)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_timer_say_nhua",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "thoi_gian_timer",
+   "fieldtype": "Float",
+   "label": "Th\u1eddi gian timer (s)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "say_nhua",
+   "fieldtype": "Data",
+   "label": "S\u1ea5y nh\u1ef1a"
+  },
+  {
+   "fieldname": "thoi_gian_say_toi_thieu",
+   "fieldtype": "Float",
+   "label": "Th\u1eddi gian s\u1ea5y t\u1ed1i thi\u1ec3u (Gi\u1edd)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "loai_may_say",
+   "fieldtype": "Data",
+   "label": "Lo\u1ea1i m\u00e1y s\u1ea5y"
+  },
+  {
+   "fieldname": "sec_thong_so_ep_khuon",
+   "fieldtype": "Section Break",
+   "label": "\u0110i\u1ec1u ki\u1ec7n \u00e9p & h\u00e0nh tr\u00ecnh"
+  },
+  {
+   "fieldname": "chieu_dai_day_thoat_sp",
+   "fieldtype": "Float",
+   "label": "Chi\u1ec1u d\u00e0i \u0111\u1ea9y tho\u00e1t SP (mm)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "ap_luc_phun_lon_nhat",
+   "fieldtype": "Float",
+   "label": "\u00c1p l\u1ef1c phun l\u1edbn nh\u1ea5t",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "ap_luc_nen_lon_nhat",
+   "fieldtype": "Float",
+   "label": "\u00c1p l\u1ef1c n\u00e9n l\u1edbn nh\u1ea5t (MPA)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_thong_so_ep_khuon",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "loai_may_on_dinh_nhiet",
+   "fieldtype": "Data",
+   "label": "Lo\u1ea1i m\u00e1y \u1ed5n \u0111\u1ecbnh nhi\u1ec7t"
+  },
+  {
+   "fieldname": "sec_thiet_bi_phu_tro",
+   "fieldtype": "Section Break",
+   "label": "Thi\u1ebft b\u1ecb ph\u1ee5 tr\u1ee3 & m\u1ed1c th\u1eddi gian"
+  },
+  {
+   "fieldname": "sl_may_bom_chiller",
+   "fieldtype": "Int",
+   "label": "SL m\u00e1y b\u01a1m chiller",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "sl_may_bom_nuoc_nong",
+   "fieldtype": "Int",
+   "label": "SL m\u00e1y b\u01a1m n\u01b0\u1edbc n\u00f3ng",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "sl_may_bom_dau",
+   "fieldtype": "Int",
+   "label": "SL m\u00e1y b\u01a1m d\u1ea7u",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_thiet_bi_phu_tro",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ngay_bat_dau_lam_khuon",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y b\u1eaft \u0111\u1ea7u l\u00e0m khu\u00f4n"
+  },
+  {
+   "fieldname": "ngay_bao_hanh_gan_nhat",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y b\u1ea3o h\u00e0nh g\u1ea7n nh\u1ea5t"
+  },
+  {
+   "fieldname": "tab_tuoi_tho",
+   "fieldtype": "Tab Break",
+   "label": "Tu\u1ed5i th\u1ecd & B\u1ea3o d\u01b0\u1ee1ng"
+  },
+  {
+   "fieldname": "sec_shot",
+   "fieldtype": "Section Break",
+   "label": "C\u1ea3nh b\u00e1o tu\u1ed5i th\u1ecd (Shot)"
+  },
+  {
+   "fieldname": "tong_so_shot",
+   "fieldtype": "Int",
+   "label": "T\u1ed5ng s\u1ed1 shot",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "so_shot_hien_tai",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 shot sau b\u1ea3o d\u01b0\u1ee1ng",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "so_shot_bd_gan_nhat",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 shot b\u1ea3o d\u01b0\u1ee1ng g\u1ea7n nh\u1ea5t",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "column_break_affb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shot_bao_hanh",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 shot b\u1ea3o h\u00e0nh khu\u00f4n",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "chu_ky_bao_duong_shot",
+   "fieldtype": "Int",
+   "label": "S\u1ed1 shot b\u1ea3o tr\u00ec",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "sec_thoi_gian",
+   "fieldtype": "Section Break",
+   "label": "C\u1ea3nh b\u00e1o th\u1eddi gian"
+  },
+  {
+   "fieldname": "ngay_bd_gan_nhat",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y b\u1ea3o d\u01b0\u1ee1ng g\u1ea7n nh\u1ea5t"
+  },
+  {
+   "fieldname": "column_break_vkor",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "chu_ky_bao_duong_ngay",
+   "fieldtype": "Int",
+   "label": "TG b\u1ea3o tr\u00ec t\u1ed1i \u0111a (ng\u00e0y)",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "sec_ghi_chu",
+   "fieldtype": "Section Break",
+   "label": "Ghi ch\u00fa b\u1ea3o tr\u00ec"
+  },
+  {
+   "fieldname": "diem_chu_y_dac_biet",
+   "fieldtype": "Small Text",
+   "label": "\u0110i\u1ec3m ch\u00fa \u00fd \u0111\u1eb7c bi\u1ec7t"
+  },
+  {
+   "fieldname": "diem_chu_y_bao_tri",
+   "fieldtype": "Small Text",
+   "label": "\u0110i\u1ec3m ch\u00fa \u00fd \u0111\u1eb7c bi\u1ec7t khi b\u1ea3o tr\u00ec"
+  },
+  {
+   "fieldname": "ghi_chu_chung",
+   "fieldtype": "Small Text",
+   "label": "Ghi ch\u00fa chung"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-28 08:54:41.697445",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Ho So Khuon",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "QL Khuon Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

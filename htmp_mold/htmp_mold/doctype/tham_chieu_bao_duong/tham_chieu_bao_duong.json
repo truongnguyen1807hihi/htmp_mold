@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-20 11:54:29.512103",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "loai_tham_chieu",
+  "tieu_de",
+  "noi_dung",
+  "thu_tu"
+ ],
+ "fields": [
+  {
+   "fieldname": "loai_tham_chieu",
+   "fieldtype": "Select",
+   "label": "Lo\u1ea1i tham chi\u1ebfu",
+   "options": "GUIDE\nCHECK_ITEM\nNOTE"
+  },
+  {
+   "fieldname": "tieu_de",
+   "fieldtype": "Data",
+   "label": "Ti\u00eau \u0111\u1ec1"
+  },
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Small Text",
+   "label": "N\u1ed9i dung"
+  },
+  {
+   "fieldname": "thu_tu",
+   "fieldtype": "Int",
+   "label": "Th\u1ee9 t\u1ef1"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-20 11:55:51.103784",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Tham Chieu Bao Duong",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

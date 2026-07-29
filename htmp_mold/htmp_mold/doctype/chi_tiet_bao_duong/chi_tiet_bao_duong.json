@@ -1,0 +1,54 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-15 22:59:03.843006",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "hang_muc",
+  "noi_dung",
+  "ket_qua",
+  "ghi_chu"
+ ],
+ "fields": [
+  {
+   "fieldname": "hang_muc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ea1ng m\u1ee5c",
+   "options": "Hang Muc Kiem Tra"
+  },
+  {
+   "fieldname": "noi_dung",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "N\u1ed9i dung"
+  },
+  {
+   "fieldname": "ket_qua",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "K\u1ebft qu\u1ea3",
+   "options": "\u0110\u1ea1t\nTheo d\u00f5i"
+  },
+  {
+   "fieldname": "ghi_chu",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Ghi ch\u00fa k\u1ebft qu\u1ea3"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-07-20 12:10:50.083092",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Chi Tiet Bao Duong",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

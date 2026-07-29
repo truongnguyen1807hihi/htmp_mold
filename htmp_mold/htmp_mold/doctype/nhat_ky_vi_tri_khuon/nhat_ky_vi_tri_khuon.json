@@ -1,0 +1,87 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-22 16:32:31.224197",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ma_khuon",
+  "vi_tri_cu",
+  "vi_tri_moi",
+  "ma_kho",
+  "khu_vuc_vi_tri",
+  "thoi_gian_cap_nhat",
+  "nguoi_cap_nhat",
+  "nguon_cap_nhat"
+ ],
+ "fields": [
+  {
+   "fieldname": "ma_khuon",
+   "fieldtype": "Link",
+   "label": "M\u00e3 khu\u00f4n",
+   "options": "Ho So Khuon"
+  },
+  {
+   "fieldname": "vi_tri_cu",
+   "fieldtype": "Link",
+   "label": "V\u1ecb tr\u00ed c\u0169",
+   "options": "Danh Muc Vi Tri Khuon"
+  },
+  {
+   "fieldname": "vi_tri_moi",
+   "fieldtype": "Link",
+   "label": "V\u1ecb tr\u00ed m\u1edbi",
+   "options": "Danh Muc Vi Tri Khuon"
+  },
+  {
+   "fieldname": "ma_kho",
+   "fieldtype": "Data",
+   "label": "M\u00e3 kho"
+  },
+  {
+   "fieldname": "khu_vuc_vi_tri",
+   "fieldtype": "Data",
+   "label": "Khu v\u1ef1c"
+  },
+  {
+   "fieldname": "thoi_gian_cap_nhat",
+   "fieldtype": "Datetime",
+   "label": "Th\u1eddi gian c\u1eadp nh\u1eadt"
+  },
+  {
+   "fieldname": "nguoi_cap_nhat",
+   "fieldtype": "Data",
+   "label": "Ng\u01b0\u1eddi c\u1eadp nh\u1eadt"
+  },
+  {
+   "fieldname": "nguon_cap_nhat",
+   "fieldtype": "Select",
+   "label": "Ngu\u1ed3n c\u1eadp nh\u1eadt",
+   "options": "Qu\u00e9t m\u00e3\nNh\u1eadp tay\nImport\nAPI"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-22 16:50:44.765049",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Nhat Ky Vi Tri Khuon",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

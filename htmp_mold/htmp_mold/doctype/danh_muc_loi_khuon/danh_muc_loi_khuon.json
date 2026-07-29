@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:ma_loi",
+ "creation": "2026-07-11 10:23:29.850613",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "khai_b\u00e1o_l\u1ed7i_khu\u00f4n_section",
+  "ma_loi",
+  "ten_loi",
+  "nhom_loi",
+  "mo_ta"
+ ],
+ "fields": [
+  {
+   "fieldname": "khai_b\u00e1o_l\u1ed7i_khu\u00f4n_section",
+   "fieldtype": "Section Break",
+   "label": "Khai b\u00e1o l\u1ed7i khu\u00f4n"
+  },
+  {
+   "fieldname": "ma_loi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "M\u00e3 l\u1ed7i",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "ten_loi",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "T\u00ean l\u1ed7i",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nhom_loi",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Nh\u00f3m l\u1ed7i",
+   "options": "Ngo\u1ea1i quan\nK\u00edch th\u01b0\u1edbc\nK\u1ebft c\u1ea5u\nKh\u00e1c"
+  },
+  {
+   "fieldname": "mo_ta",
+   "fieldtype": "Small Text",
+   "label": "M\u00f4 t\u1ea3"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-11 10:32:27.415093",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Danh Muc Loi Khuon",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

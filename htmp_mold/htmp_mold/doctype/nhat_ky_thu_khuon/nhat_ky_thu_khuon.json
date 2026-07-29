@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-15 22:37:48.512916",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_yyga",
+  "ma_khuon",
+  "loai_thu_khuon",
+  "ngay_thu",
+  "column_break_youq",
+  "nguoi_thu",
+  "trang_thai_ket_qua",
+  "chi_ti\u1ebft_th\u1eed_khu\u00f4n_section",
+  "chi_tiet_thu_khuon",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_yyga",
+   "fieldtype": "Section Break",
+   "label": "Th\u00f4ng tin th\u1eed khu\u00f4n"
+  },
+  {
+   "fieldname": "ma_khuon",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "M\u00e3 khu\u00f4n",
+   "options": "Ho So Khuon",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loai_thu_khuon",
+   "fieldtype": "Select",
+   "label": "Lo\u1ea1i th\u1eed khu\u00f4n",
+   "options": "T0\nT1\nT2\nT3\nLPP\nFAT\nSAT"
+  },
+  {
+   "default": "Today",
+   "fieldname": "ngay_thu",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y th\u1eed",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_youq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nguoi_thu",
+   "fieldtype": "Link",
+   "label": "Ng\u01b0\u1eddi th\u1eed",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trang_thai_ket_qua",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i k\u1ebft qu\u1ea3",
+   "options": "OK\nNG\nConditional OK"
+  },
+  {
+   "fieldname": "chi_ti\u1ebft_th\u1eed_khu\u00f4n_section",
+   "fieldtype": "Section Break",
+   "label": "Chi ti\u1ebft th\u1eed khu\u00f4n"
+  },
+  {
+   "fieldname": "chi_tiet_thu_khuon",
+   "fieldtype": "Table",
+   "label": "Chi ti\u1ebft c\u00e1c l\u1ea7n th\u1eed khu\u00f4n",
+   "options": "Chi Tiet Thu Khuon"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Nhat Ky Thu Khuon",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-07-17 08:03:31.200660",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Nhat Ky Thu Khuon",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

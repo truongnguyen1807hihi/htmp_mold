@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-15 22:43:47.544414",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "stt",
+  "hang_muc",
+  "ket_qua",
+  "hinh_anh",
+  "ghi_chu"
+ ],
+ "fields": [
+  {
+   "fieldname": "stt",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "STT"
+  },
+  {
+   "fieldname": "hang_muc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "H\u1ea1ng m\u1ee5c"
+  },
+  {
+   "fieldname": "ket_qua",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "K\u1ebft qu\u1ea3",
+   "options": "\u0110\u1ea1t\nKh\u00f4ng \u0111\u1ea1t"
+  },
+  {
+   "fieldname": "hinh_anh",
+   "fieldtype": "Attach Image",
+   "label": "H\u00ecnh \u1ea3nh"
+  },
+  {
+   "fieldname": "ghi_chu",
+   "fieldtype": "Small Text",
+   "label": "Ghi ch\u00fa"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-07-15 22:46:43.144021",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Chi Tiet Thu Khuon",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

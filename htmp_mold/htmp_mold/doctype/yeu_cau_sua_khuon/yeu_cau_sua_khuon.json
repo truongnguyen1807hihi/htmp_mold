@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-15 22:51:46.412232",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ocq5",
+  "ma_khuon",
+  "ngay_ghi_nhan",
+  "nguoi_ghi_nhan",
+  "loai_loi",
+  "noi_dung_loi",
+  "anh_dinh_kem",
+  "phuong_an_sua",
+  "trang_thai",
+  "ngay_hoan_thanh",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ocq5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ma_khuon",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "M\u00e3 khu\u00f4n",
+   "options": "Ho So Khuon",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "ngay_ghi_nhan",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y ghi nh\u1eadn",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nguoi_ghi_nhan",
+   "fieldtype": "Link",
+   "label": "Ng\u01b0\u1eddi ghi nh\u1eadn",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "loai_loi",
+   "fieldtype": "Link",
+   "label": "Lo\u1ea1i l\u1ed7i",
+   "options": "Danh Muc Loi Khuon"
+  },
+  {
+   "fieldname": "noi_dung_loi",
+   "fieldtype": "Small Text",
+   "label": "N\u1ed9i dung l\u1ed7i"
+  },
+  {
+   "fieldname": "anh_dinh_kem",
+   "fieldtype": "Attach Image",
+   "label": "\u1ea2nh \u0111\u00ednh k\u00e8m"
+  },
+  {
+   "fieldname": "phuong_an_sua",
+   "fieldtype": "Small Text",
+   "label": "Ph\u01b0\u01a1ng \u00e1n s\u1eeda"
+  },
+  {
+   "fieldname": "trang_thai",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Tr\u1ea1ng th\u00e1i",
+   "options": "\u0110ang s\u1eeda\nHo\u00e0n th\u00e0nh\nH\u1ee7y"
+  },
+  {
+   "fieldname": "ngay_hoan_thanh",
+   "fieldtype": "Date",
+   "label": "Ng\u00e0y ho\u00e0n th\u00e0nh"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Yeu Cau Sua Khuon",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-07-20 14:05:51.112629",
+ "modified_by": "Administrator",
+ "module": "Htmp Mold",
+ "name": "Yeu Cau Sua Khuon",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
